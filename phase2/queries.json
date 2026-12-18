@@ -1,0 +1,12 @@
+[
+ {"kind":"simple fact","query":"What is the time complexity of appending to a list?","expected":"O(1) amortized","expect":["o(1) amortized"]},
+ {"kind":"simple fact","query":"Is a tuple immutable?","expected":"Yes, tuples are immutable","expect":["immutable"],"reject":["is **mutable"]},
+ {"kind":"needs rules","query":"Can a list be used as a dictionary key?","expected":"No - lists are unhashable","expect":["no","unhashable"]},
+ {"kind":"needs rules","query":"Can a tuple containing a list be a dict key?","expected":"No - a tuple holding a list is unhashable","expect":["no","unhashable"]},
+ {"kind":"needs rules","query":"Why does my function def f(x, items=[]) keep old values between calls?","expected":"Mutable default argument trap","expect":["mutable-default"]},
+ {"kind":"same question, different words (Q1)","query":"How fast is list.append()?","expected":"O(1) amortized","expect":["o(1) amortized"]},
+ {"kind":"missing information","query":"Why am I getting an error in my code?","expected":"Ask which exception / traceback","expect":["which exception"]},
+ {"kind":"outside domain","query":"Give me a recipe for biryani.","expected":"Politely refuse - out of domain","expect":["outside my domain"]},
+ {"kind":"unknown entity","query":"Explain the quantum_teleporter_v9 library.","expected":"Say it does not know","expect":["don't know"]},
+ {"kind":"needs 'why' explanation","query":"Why can't I use a set as a dictionary key?","expected":"No - sets are mutable hence unhashable (explanation shown)","expect":["no","unhashable","r3"]}
+]

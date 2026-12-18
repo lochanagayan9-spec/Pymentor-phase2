@@ -1,0 +1,102 @@
+[
+ {
+  "n": 1,
+  "kind": "simple fact",
+  "query": "What is the time complexity of appending to a list?",
+  "expected": "O(1) amortized",
+  "answer": "Appending on a `list` is **O(1) amortized**.\n\n*Reason:* **R11** (appending to a dynamic array is O(1) amortized).",
+  "status": "success",
+  "time_s": 0.0014969549999932497,
+  "correct": true
+ },
+ {
+  "n": 2,
+  "kind": "simple fact",
+  "query": "Is a tuple immutable?",
+  "expected": "Yes, tuples are immutable",
+  "answer": "`tuple` is **immutable**.\n\n*Reason:* it is a known fact in my knowledge base (`immutable(tuple)`).",
+  "status": "success",
+  "time_s": 0.00033427899998628163,
+  "correct": true
+ },
+ {
+  "n": 3,
+  "kind": "needs rules",
+  "query": "Can a list be used as a dictionary key?",
+  "expected": "No - lists are unhashable",
+  "answer": "**No** \u2014 `list` is unhashable, so it cannot be a dictionary key.\n\n*Reason:* **R3** (mutable built-in types (list, dict, set) are unhashable).",
+  "status": "success",
+  "time_s": 0.00330974699997455,
+  "correct": true
+ },
+ {
+  "n": 4,
+  "kind": "needs rules",
+  "query": "Can a tuple containing a list be a dict key?",
+  "expected": "No - a tuple holding a list is unhashable",
+  "answer": "**No** \u2014 `your tuple` is unhashable, so it cannot be a dictionary key.\n\n*Reason:* **R4** (a container that holds a mutable element is unhashable).",
+  "status": "success",
+  "time_s": 0.004422850999986849,
+  "correct": true
+ },
+ {
+  "n": 5,
+  "kind": "needs rules",
+  "query": "Why does my function def f(x, items=[]) keep old values between calls?",
+  "expected": "Mutable default argument trap",
+  "answer": "**Yes, that is the mutable-default-argument trap.** The default `items=[]` is created **once** when `f` is defined and is shared by every call.\n\n**Fix:** use `items=None` and create a new `list` inside the function.\n\n*Reason:* **R16** (a mutable default argument is created once and shared between calls).",
+  "status": "success",
+  "time_s": 0.0003684120000002622,
+  "correct": true
+ },
+ {
+  "n": 6,
+  "kind": "same question, different words (Q1)",
+  "query": "How fast is list.append()?",
+  "expected": "O(1) amortized",
+  "answer": "Appending on a `list` is **O(1) amortized**.\n\n*Reason:* **R11** (appending to a dynamic array is O(1) amortized).",
+  "status": "success",
+  "time_s": 0.0003132049999976516,
+  "correct": true
+ },
+ {
+  "n": 7,
+  "kind": "missing information",
+  "query": "Why am I getting an error in my code?",
+  "expected": "Ask which exception / traceback",
+  "answer": "Which exception do you see (e.g. KeyError, TypeError, IndexError)? Paste the last line of the traceback.",
+  "status": "needs_info",
+  "time_s": 0.00028100400001562775,
+  "correct": true
+ },
+ {
+  "n": 8,
+  "kind": "outside domain",
+  "query": "Give me a recipe for biryani.",
+  "expected": "Politely refuse - out of domain",
+  "answer": "That looks outside my domain (core Python concepts), so I won't guess. Try asking about hashability, mutability, complexity, exceptions, or Python traps \u2014 type **help** to see what I can answer.",
+  "status": "out_of_domain",
+  "time_s": 8.058599999571925e-05,
+  "correct": true
+ },
+ {
+  "n": 9,
+  "kind": "unknown entity",
+  "query": "Explain the quantum_teleporter_v9 library.",
+  "expected": "Say it does not know",
+  "answer": "I don't know `quantum_teleporter_v9` \u2014 it is not in my knowledge base, so I won't guess what it does.",
+  "status": "unknown",
+  "time_s": 0.00038509700002009595,
+  "correct": true
+ },
+ {
+  "n": 10,
+  "kind": "needs 'why' explanation",
+  "query": "Why can't I use a set as a dictionary key?",
+  "expected": "No - sets are mutable hence unhashable (explanation shown)",
+  "answer": "**No** \u2014 `set` is unhashable, so it cannot be a dictionary key.\n\n*Reason:* **R3** (mutable built-in types (list, dict, set) are unhashable).",
+  "status": "success",
+  "time_s": 0.002310227999998915,
+  "correct": true
+ }
+]
