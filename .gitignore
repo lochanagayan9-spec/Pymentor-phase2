@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+phase1/.env
+*.db
+*.sqlite3
+logs/
+.DS_Store

@@ -1,0 +1,7 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+# report generation only (tools/build_report.py):
+reportlab>=4.0
+pillow>=10.0
+# also needs Graphviz installed (the `dot` command) to draw the proof-tree PNGs
